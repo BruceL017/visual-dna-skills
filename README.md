@@ -216,5 +216,6 @@ skills/
     agents/openai.yaml
     references/artifact-router.md
     references/anti-slop-quality-gate.md
+    references/html-engineering-spec.md
     references/brand-integration-slot.md
 ```
