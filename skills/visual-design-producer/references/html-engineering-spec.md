@@ -64,7 +64,7 @@ Add speaker notes only when the user explicitly asks. Format:
 </script>
 ```
 
-Call `window.postMessage({ slideIndexChanged: N })` on init and on every slide change so notes stay in sync with the visible slide.
+If the deck is embedded in a host shell that renders speaker notes (for example a preview pane that reads the `#speaker-notes` block), call `window.postMessage({ slideIndexChanged: N })` on init and on every slide change so the host can sync. In a standalone HTML file there is no parent listener, so this call is a no-op — the notes block is still valid data that any future renderer can read.
 
 ## Pre-Delivery Structural Self-Check
 
