@@ -126,8 +126,25 @@ A copyable prompt block that instructs `visual-design-producer` how to use this 
 
 The downstream prompt must tell `visual-design-producer`:
 
+- If a structured `Producer Handoff` block is present, use it as the primary production brief.
+- If no `Producer Handoff` is present but Visual DNA is present, infer production direction from Visual DNA.
+- If no Visual DNA is present, operate in standalone production mode from the user brief.
 - Use the Visual DNA abstractly.
 - Create an original artifact for the new brief.
 - Do not copy the source identity, logos, exact layouts, proprietary components, or exact copy.
 - Use `brandless` mode unless brand context is supplied.
 - Run the anti-slop quality gate before delivery.
+
+When the downstream prompt is structured, prefer this lightweight shape:
+
+```text
+Producer Handoff
+- Production brief:
+- Target artifact:
+- Visual DNA to preserve:
+- JSON/tokens to use:
+- Real target context to read, if any:
+- Brand mode:
+- Non-transferable source elements:
+- Quality checks:
+```
