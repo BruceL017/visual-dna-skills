@@ -60,3 +60,4 @@ Brand context may include:
 - Use target-brand assets only when the user provides or authorizes them.
 - If target-brand and visual DNA conflict, prioritize target-brand identity for brand marks, palette, typography, and tone, while preserving DNA as mood, rhythm, composition, and interaction feel.
 - If brand evidence is incomplete, state assumptions briefly and continue only when the missing detail is not essential.
+- For producer-side originality and anti-slop checks, use `references/anti-slop-quality-gate.md` as the authority.

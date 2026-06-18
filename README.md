@@ -20,7 +20,7 @@ It outputs:
 
 ### `visual-design-producer`
 
-Use this skill when you already have a `Visual DNA Design System` and want to produce an original HTML artifact.
+Use this skill when you have a `Producer Handoff`, a `Visual DNA Design System`, or a standalone production brief and want to produce an original HTML artifact.
 
 It supports:
 
@@ -108,6 +108,16 @@ Use $visual-design-producer to produce an original HTML landing page from this V
 
 ```text
 Use this Visual DNA and JSON tokens to create a dashboard in brandless mode.
+```
+
+```text
+Use $visual-design-producer in standalone mode to create an HTML landing page from this brief.
+```
+
+Input priority:
+
+```text
+Producer Handoff -> Visual DNA -> standalone brief
 ```
 
 ## Call Both Skills Together
@@ -205,6 +215,8 @@ CHAIN_OK=true
 ## Repository Layout
 
 ```text
+README.md
+visual-dna-skills-optimization.md
 skills/
   visual-dna-system/
     SKILL.md
