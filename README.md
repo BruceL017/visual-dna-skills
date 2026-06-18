@@ -1,6 +1,6 @@
 # Visual DNA Skills
 
-Maintainer: bittaso001@gmail.com
+Maintainer: @BruceL017
 
 This repository contains two Codex skills for extracting visual DNA from references and producing original visual artifacts from that DNA.
 
