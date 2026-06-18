@@ -128,6 +128,7 @@ skills/
   visual-dna-system/
     SKILL.md
     agents/openai.yaml
+    references/example-mini-output.md
     references/output-schema.md
     references/originality-guardrails.md
   visual-design-producer/
