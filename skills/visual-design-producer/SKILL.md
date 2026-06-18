@@ -40,7 +40,7 @@ CREATE A TODO LIST FOR THE TASKS BELOW:
 5. Select the artifact route using `references/artifact-router.md`.
 6. Create a new medium-specific visual system from the visual DNA, new brief, and optional brand context.
 7. Generate original layout and visual directions. Do not treat the source sample as a template.
-8. Produce HTML by default.
+8. Produce HTML by default, following `references/html-engineering-spec.md`.
 9. Add user-requested secondary formats such as slide outline, CSS variables, copyable prompt, or export notes.
 10. Run the anti-slop quality gate in `references/anti-slop-quality-gate.md`.
 11. Deliver the HTML artifact, secondary outputs if any, and a brief quality-gate summary.
@@ -130,6 +130,7 @@ Reason: This copies source identity. Produce an original artifact from abstract 
 The task is complete when:
 
 - HTML output is produced by default.
+- HTML follows the engineering spec in `references/html-engineering-spec.md`.
 - The output uses the Visual DNA abstractly.
 - `brandless` mode works without any brand path.
 - Optional `brand-on` mode is available when brand context is provided.
